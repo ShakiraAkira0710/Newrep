@@ -1,0 +1,111 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Kira
+build_property.RootNamespace = Kira
+build_property.ProjectDir = C:\Users\JK\Documents\newportfolio\Kira\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\JK\Documents\newportfolio\Kira
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Components/App.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Components/Pages/About.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBYm91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Components/Pages/Contact.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDb250YWN0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Components/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xIb21lLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Components/Pages/NotFound.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xOb3RGb3VuZC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Components/Pages/Project.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQcm9qZWN0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Components/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb3V0ZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Components/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xfSW1wb3J0cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Kira/Components/App.razor]
+build_metadata.AdditionalFiles.TargetPath = S2lyYVxDb21wb25lbnRzXEFwcC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Kira/Components/Pages/Counter.razor]
+build_metadata.AdditionalFiles.TargetPath = S2lyYVxDb21wb25lbnRzXFBhZ2VzXENvdW50ZXIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Kira/Components/Pages/Error.razor]
+build_metadata.AdditionalFiles.TargetPath = S2lyYVxDb21wb25lbnRzXFBhZ2VzXEVycm9yLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Kira/Components/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = S2lyYVxDb21wb25lbnRzXFBhZ2VzXEhvbWUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Kira/Components/Pages/NotFound.razor]
+build_metadata.AdditionalFiles.TargetPath = S2lyYVxDb21wb25lbnRzXFBhZ2VzXE5vdEZvdW5kLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Kira/Components/Pages/Weather.razor]
+build_metadata.AdditionalFiles.TargetPath = S2lyYVxDb21wb25lbnRzXFBhZ2VzXFdlYXRoZXIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Kira/Components/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = S2lyYVxDb21wb25lbnRzXFJvdXRlcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Kira/Components/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = S2lyYVxDb21wb25lbnRzXF9JbXBvcnRzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/JK/Documents/newportfolio/Kira/Components/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTWFpbkxheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-so88r26dwa
+
+[C:/Users/JK/Documents/newportfolio/Kira/Components/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTmF2TWVudS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-pkw2eav4lk
+
+[C:/Users/JK/Documents/newportfolio/Kira/Components/Layout/ReconnectModal.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcUmVjb25uZWN0TW9kYWwucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-qlirag0xtm
+
+[C:/Users/JK/Documents/newportfolio/Kira/Kira/Components/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = S2lyYVxDb21wb25lbnRzXExheW91dFxNYWluTGF5b3V0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-u4fa9fbu0d
+
+[C:/Users/JK/Documents/newportfolio/Kira/Kira/Components/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = S2lyYVxDb21wb25lbnRzXExheW91dFxOYXZNZW51LnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-oljpdtqvxo
+
+[C:/Users/JK/Documents/newportfolio/Kira/Kira/Components/Layout/ReconnectModal.razor]
+build_metadata.AdditionalFiles.TargetPath = S2lyYVxDb21wb25lbnRzXExheW91dFxSZWNvbm5lY3RNb2RhbC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-brf1v2exgr

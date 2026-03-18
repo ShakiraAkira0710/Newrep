@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "lC37tkD17mM=",
+  "dgSpecHash": "wn+C3JOq0/U=",
   "success": true,
   "projectFilePath": "C:\\Users\\JK\\Documents\\newportfolio\\Kira\\Kira.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\JK\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.3\\microsoft.aspnetcore.app.internal.assets.10.0.3.nupkg.sha512"
+    "C:\\Users\\JK\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.5\\microsoft.aspnetcore.app.internal.assets.10.0.5.nupkg.sha512"
   ],
   "logs": []
 }
