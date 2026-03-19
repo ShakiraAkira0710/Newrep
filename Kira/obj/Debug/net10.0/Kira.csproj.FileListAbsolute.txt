@@ -1,3 +1,12 @@
+C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\EmbeddedAttribute.cs
+C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\ValidatableTypeAttribute.cs
+C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\Kira.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\Kira.AssemblyInfoInputs.cache
+C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\Kira.AssemblyInfo.cs
+C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\Kira.csproj.CoreCompileInputs.cache
+C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\Kira.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\Kira.sourcelink.json
 C:\Users\JK\Documents\newportfolio\Kira\bin\Debug\net10.0\appsettings.Development.json
 C:\Users\JK\Documents\newportfolio\Kira\bin\Debug\net10.0\appsettings.json
 C:\Users\JK\Documents\newportfolio\Kira\bin\Debug\net10.0\Kira.staticwebassets.runtime.json
@@ -7,14 +16,6 @@ C:\Users\JK\Documents\newportfolio\Kira\bin\Debug\net10.0\Kira.deps.json
 C:\Users\JK\Documents\newportfolio\Kira\bin\Debug\net10.0\Kira.runtimeconfig.json
 C:\Users\JK\Documents\newportfolio\Kira\bin\Debug\net10.0\Kira.dll
 C:\Users\JK\Documents\newportfolio\Kira\bin\Debug\net10.0\Kira.pdb
-C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\EmbeddedAttribute.cs
-C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\ValidatableTypeAttribute.cs
-C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\rpswa.dswa.cache.json
-C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\Kira.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\Kira.AssemblyInfoInputs.cache
-C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\Kira.AssemblyInfo.cs
-C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\Kira.csproj.CoreCompileInputs.cache
-C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\Kira.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
@@ -23,6 +24,7 @@ C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\scopedcss\Components\L
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\scopedcss\Components\Layout\ReconnectModal.razor.rz.scp.css
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\scopedcss\bundle\Kira.styles.css
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\scopedcss\projectbundle\Kira.bundle.scp.css
+C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\compressed\it8ik3ykyd-{0}-0kshwbajn3-0kshwbajn3.gz
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\compressed\cebd17bfqr-{0}-bqjiyaj88i-bqjiyaj88i.gz
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\compressed\0bi50joy1a-{0}-c2jlpeoesf-c2jlpeoesf.gz
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\compressed\vtactf5mr8-{0}-erw9l3u2r3-erw9l3u2r3.gz
@@ -68,6 +70,8 @@ C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\compressed\44j7doaqcp-
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\compressed\tkz6ceolwv-{0}-63fj8s7r0e-63fj8s7r0e.gz
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\compressed\5pe7d7z2cu-{0}-0j3bgjxly4-0j3bgjxly4.gz
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\compressed\tlxpg2k43r-{0}-abdmv1u4y3-abdmv1u4y3.gz
+C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\compressed\lw97p24a7o-{0}-b9228eflpl-b9228eflpl.gz
+C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\compressed\dfikuty4kg-{0}-2tj1sjhksk-2tj1sjhksk.gz
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\compressed\2n01y6v2dn-{0}-42d1ni36qv-42d1ni36qv.gz
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\compressed\n2oz37pjmh-{0}-42d1ni36qv-42d1ni36qv.gz
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\staticwebassets.build.json
@@ -80,6 +84,3 @@ C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\refint\Kira.dll
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\Kira.pdb
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\Kira.genruntimeconfig.cache
 C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\ref\Kira.dll
-C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\compressed\lw97p24a7o-{0}-b9228eflpl-b9228eflpl.gz
-C:\Users\JK\Documents\newportfolio\Kira\obj\Debug\net10.0\compressed\dfikuty4kg-{0}-2tj1sjhksk-2tj1sjhksk.gz
-C:\Users\JK\Documents\newportfolio\kira\obj\Debug\net10.0\compressed\it8ik3ykyd-{0}-0kshwbajn3-0kshwbajn3.gz
